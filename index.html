@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
+<meta name="theme-color" content="#0b0713">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<title>Cabildo Quest</title>
+<meta name="claude:search" content="Juego de estudio en pixel art oscuro y gótico, con castillo, combates por preguntas, combos, cofres, logros y repaso espaciado. Incluye guías por materia y un grimorio de autores de ciencias políticas y administración pública municipal. Parecido a un RPG tipo Castlevania.">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg"></canvas>
+<div id="fog"></div>
+<div id="flash"></div>
+<main id="app"></main>
+<div id="toast"></div>
+<script src="m1.js"></script>
+<script src="m2.js"></script>
+<script src="m3.js"></script>
+<script src="autores.js"></script>
+<script src="sprites.js"></script>
+<script src="app.js"></script>
+<script>if('serviceWorker' in navigator && location.protocol.startsWith('http')){navigator.serviceWorker.register('sw.js').catch(function(){})}</script>
+</body>
+</html>
